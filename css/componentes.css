@@ -1,0 +1,172 @@
+/*
+ * Estilos dos componentes do front (copiados dos `styles` de cada *.component.ts). No Angular eles são encapsulados por
+ * componente; aqui o seletor do componente (app-...) faz o mesmo papel de escopo. Valores sem alteração.
+ */
+
+/* marca.component.ts */
+app-marca { display: inline-flex; align-items: center; gap: 10px; vertical-align: middle; }
+app-marca .escudo { display: block; flex: none; border: 0; border-radius: 0; }
+app-marca .wm { font-family: var(--display); font-weight: 700; font-size: 1.2rem; letter-spacing: .01em; line-height: 1; white-space: nowrap; }
+app-marca .l { font-weight: 500; }
+app-icone { display: inline-flex; }
+app-quadro-topo, app-folha-sobreposta { display: block; }
+
+/* onde-esta-agora.component.ts */
+app-onde-esta-agora { display: block; }
+app-onde-esta-agora.completo { margin-bottom: 22px; }
+app-onde-esta-agora .onde-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 13px; min-height: 32px; }
+app-onde-esta-agora .onde-linha-texto { overflow-wrap: anywhere; }
+app-onde-esta-agora .ponto { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--slate); }
+app-onde-esta-agora .ponto.ativo { background: var(--ok); }
+app-onde-esta-agora .ponto.atencao { background: var(--warn); }
+app-onde-esta-agora .ponto.encerrado { background: var(--trail-deep); }
+app-onde-esta-agora .ponto.erro { background: var(--bad); }
+app-onde-esta-agora .onde-corpo-resumido { margin-top: 10px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; }
+app-onde-esta-agora .onde { min-height: 150px; }
+app-onde-esta-agora .onde-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; margin-bottom: 10px; }
+app-onde-esta-agora .onde-head h2 { display: flex; align-items: center; gap: 10px; }
+app-onde-esta-agora .onde-head h2 .icon { color: var(--trail); width: 23px; height: 23px; }
+app-onde-esta-agora .onde-modelo { font-size: 12px; }
+app-onde-esta-agora .onde-principal { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+app-onde-esta-agora .onde-etapa { font-size: 20px; font-weight: 700; color: var(--trail-deep); margin: 0; overflow-wrap: anywhere; }
+app-onde-esta-agora .onde-paralelo { border: 0; cursor: pointer; font: inherit; font-size: 11px; font-weight: 600; }
+app-onde-esta-agora .onde-linhas { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 10px 0 0; }
+app-onde-esta-agora .onde-linhas dt { font-size: 11px; color: var(--slate); }
+app-onde-esta-agora .onde-linhas dd { margin: 0; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+app-onde-esta-agora .onde-participantes, app-onde-esta-agora .onde-lista, app-onde-esta-agora .onde-avisos { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
+app-onde-esta-agora .onde-participantes li, app-onde-esta-agora .onde-lista li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 13px; }
+app-onde-esta-agora .onde-avisos li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; padding: 8px 10px; border-radius: 8px; }
+app-onde-esta-agora .onde-avisos li.info { background: var(--trail-tint); color: var(--trail-deep); }
+app-onde-esta-agora .onde-avisos li.atencao { background: var(--marker-tint); color: var(--warn); }
+app-onde-esta-agora .onde-avisos .icon { width: 16px; height: 16px; flex: none; margin-top: 2px; }
+app-onde-esta-agora .onde-texto { margin: 0; font-size: 14px; }
+app-onde-esta-agora .onde-situacao { margin: 10px 0 0; font-size: 14px; overflow-wrap: anywhere; }
+.osso { display: block; height: 14px; width: 60%; border-radius: 6px; background: var(--trail-tint); }
+.osso.grande { height: 24px; width: 40%; }
+.osso.curto { width: 30%; }
+.esqueleto { display: grid; gap: 10px; }
+
+/* tramitacao.component.ts */
+app-tramitacao { display: block; margin-bottom: 22px; }
+app-tramitacao .tram { min-height: 96px; }
+app-tramitacao .tram-corpo { min-height: 72px; }
+app-tramitacao .tram-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; margin-bottom: 10px; }
+app-tramitacao .tram-head h2 { display: flex; align-items: center; gap: 10px; }
+app-tramitacao .tram-head h2 .icon { color: var(--trail); width: 23px; height: 23px; }
+app-tramitacao .tram-acoes { display: flex; flex-wrap: wrap; gap: 8px; }
+app-tramitacao .tram-filtro { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-bottom: 12px; font-size: 13px; }
+app-tramitacao .tram-filtro label { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+app-tramitacao .tram-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+app-tramitacao .tram-item { position: relative; padding: 12px 0 14px 28px; border-left: 2px solid var(--trail); margin-left: 7px; display: grid; gap: 4px; }
+app-tramitacao .tram-item::before { content: ""; position: absolute; left: -9px; top: 14px; width: 16px; height: 16px; border-radius: 50%; background: var(--trail); box-shadow: 0 0 0 4px var(--trail-tint); }
+app-tramitacao .tram-item:last-child { border-left-color: transparent; }
+app-tramitacao .tram-item.atual { border-left-style: dashed; }
+app-tramitacao .tram-item.atual::before { left: -12px; top: 11px; width: 22px; height: 22px; background: var(--marker); border: 4px solid var(--ink); box-shadow: none; }
+app-tramitacao .tram-item.correcao { margin-left: 29px; border-left-color: var(--warn); }
+app-tramitacao .tram-item.correcao::before { background: var(--warn); box-shadow: 0 0 0 4px var(--marker-tint); }
+app-tramitacao .tram-titulo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; overflow-wrap: anywhere; }
+app-tramitacao .tram-volta { margin: 0; font-size: 13px; font-weight: 600; color: var(--warn); }
+app-tramitacao .tram-datas { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--slate); }
+app-tramitacao .tram-quem { margin: 0; font-size: 13px; overflow-wrap: anywhere; }
+app-tramitacao .tram-pessoas, app-tramitacao .tram-atos, app-tramitacao .tram-marcos, app-tramitacao .tram-avisos { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+app-tramitacao .tram-pessoas li, app-tramitacao .tram-atos li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 13px; }
+app-tramitacao .tram-marcas-fin { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+app-tramitacao .tram-marcas-fin li { display: inline-flex; align-items: center; gap: 4px; overflow-wrap: anywhere; }
+app-tramitacao .tram-marcas-fin .icon { width: 14px; height: 14px; }
+app-tramitacao .tram-final { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 14px 0 0; font-size: 15px; }
+app-tramitacao .tram-final .icon { width: 18px; height: 18px; color: var(--trail-deep); }
+app-tramitacao .tram-texto { margin: 0; font-size: 14px; }
+app-tramitacao .tram-avisos { margin-top: 14px; }
+app-tramitacao .tram-avisos li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; padding: 8px 10px; border-radius: 8px; }
+app-tramitacao .tram-avisos li.info { background: var(--trail-tint); color: var(--trail-deep); }
+app-tramitacao .tram-avisos li.atencao { background: var(--marker-tint); color: var(--warn); }
+app-tramitacao .tram-avisos .icon { width: 16px; height: 16px; flex: none; margin-top: 2px; }
+
+/* fluxograma-simplificado.component.ts */
+app-fluxograma-simplificado { display: block; margin-bottom: 16px; }
+app-fluxograma-simplificado .fluxo { padding: 10px 0 4px; }
+app-fluxograma-simplificado .fluxo-linha, app-fluxograma-simplificado .faixa-linha { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px 4px; }
+app-fluxograma-simplificado .no { display: flex; align-items: center; gap: 4px; min-width: 0; }
+app-fluxograma-simplificado .seta { width: 22px; height: 12px; flex: none; color: var(--slate); }
+app-fluxograma-simplificado .caixa { position: relative; display: grid; gap: 2px; width: 148px; max-width: 100%; padding: 8px 10px; border-radius: 10px; border: 2px solid var(--trail-deep); background: var(--surface); color: inherit; font-size: 12px; overflow-wrap: anywhere; }
+app-fluxograma-simplificado .caixa:focus-visible { outline: 3px solid var(--trail-deep); outline-offset: 2px; }
+app-fluxograma-simplificado .caixa.atual { border-width: 4px; border-color: var(--ink); background: var(--marker-tint); }
+app-fluxograma-simplificado .caixa.aguardando { border-style: dashed; border-color: var(--warn); background: var(--marker-tint); }
+app-fluxograma-simplificado .caixa-rotulo { font-weight: 700; font-size: 13px; line-height: 1.25; }
+app-fluxograma-simplificado .caixa-passagem { font-weight: 600; text-decoration: underline; }
+app-fluxograma-simplificado .caixa-detalhe, app-fluxograma-simplificado .caixa-data { color: var(--slate); }
+app-fluxograma-simplificado .caixa-fin { font-weight: 600; }
+app-fluxograma-simplificado .caixa-vencida { justify-self: start; margin-top: 2px; padding: 1px 6px; border: 2px solid var(--bad); border-radius: 6px; color: var(--bad); font-weight: 700; }
+app-fluxograma-simplificado .caixa-estado { margin-top: 2px; font-weight: 600; }
+app-fluxograma-simplificado .icone-estado { display: inline-block; width: 1.3em; }
+app-fluxograma-simplificado .dica { display: none; position: absolute; left: 0; top: calc(100% + 6px); z-index: 5; min-width: 190px; max-width: 260px; padding: 8px 10px; border-radius: 8px; background: var(--ink); color: var(--surface); font-size: 12px; font-weight: 400; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); }
+app-fluxograma-simplificado .dica span { display: block; }
+app-fluxograma-simplificado .caixa:hover .dica, app-fluxograma-simplificado .caixa:focus .dica, app-fluxograma-simplificado .caixa:focus-visible .dica { display: block; }
+app-fluxograma-simplificado .faixa-quadro { padding: 6px 8px 8px; border: 2px dotted var(--warn); border-radius: 12px; }
+app-fluxograma-simplificado .faixa-rotulo { margin: 0 0 6px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; }
+app-fluxograma-simplificado .no.final { flex-direction: column; align-items: center; gap: 2px; padding: 0 6px; }
+app-fluxograma-simplificado .final-rotulo { font-weight: 700; font-size: 13px; text-align: center; max-width: 150px; overflow-wrap: anywhere; }
+app-fluxograma-simplificado .bola { width: 28px; height: 28px; }
+app-fluxograma-simplificado .final-data { font-size: 11px; }
+@media (max-width: 480px) {
+  app-fluxograma-simplificado .caixa { width: 132px; }
+  app-fluxograma-simplificado .no { flex-wrap: wrap; }
+}
+
+/* financeiro.component.ts */
+app-financeiro { display: block; margin-bottom: 22px; }
+app-financeiro .fin { min-height: 96px; }
+app-financeiro .fin-corpo { min-height: 48px; }
+app-financeiro .fin-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; margin-bottom: 10px; }
+app-financeiro .fin-head h2 { display: flex; align-items: center; gap: 10px; }
+app-financeiro .fin-head h2 .icon { color: var(--trail); width: 23px; height: 23px; }
+app-financeiro .fin-resumo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 12px; font-size: 14px; }
+app-financeiro .fin-resumo .tag, app-financeiro .fin-tabela .tag { display: inline-flex; align-items: center; gap: 4px; }
+app-financeiro .fin-resumo .tag .icon, app-financeiro .fin-tabela .tag .icon { width: 14px; height: 14px; }
+app-financeiro .fin-avisos, app-financeiro .fin-isencoes { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+app-financeiro .fin-avisos li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; padding: 8px 10px; border-radius: 8px; }
+app-financeiro .fin-avisos li.info { background: var(--trail-tint); color: var(--trail-deep); }
+app-financeiro .fin-avisos li.atencao { background: var(--marker-tint); color: var(--warn); }
+app-financeiro .fin-avisos .icon { width: 16px; height: 16px; flex: none; margin-top: 2px; }
+app-financeiro .fin-isencoes li { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; overflow-wrap: anywhere; }
+app-financeiro .fin-isencoes .icon { width: 16px; height: 16px; flex: none; margin-top: 3px; color: var(--trail-deep); }
+app-financeiro .fin-tabela { width: 100%; border-collapse: collapse; font-size: 13px; }
+app-financeiro .fin-tabela th, app-financeiro .fin-tabela td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+app-financeiro .fin-tabela thead th { font-weight: 600; color: var(--slate); white-space: nowrap; }
+app-financeiro .fin-tabela tbody th { font-weight: 600; }
+app-financeiro .fin-tabela .num { text-align: right; white-space: nowrap; }
+app-financeiro .fin-tabela td .tag + .tag { margin-left: 6px; }
+app-financeiro .fin-texto { margin: 0; font-size: 14px; }
+@media (max-width: 720px) {
+  app-financeiro .fin-tabela, app-financeiro .fin-tabela tbody, app-financeiro .fin-tabela tr, app-financeiro .fin-tabela th, app-financeiro .fin-tabela td { display: block; width: 100%; }
+  app-financeiro .fin-tabela thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  app-financeiro .fin-tabela tr { border: 1px solid var(--line); border-radius: 10px; padding: 6px 4px; margin-bottom: 10px; }
+  app-financeiro .fin-tabela th, app-financeiro .fin-tabela td { border-bottom: 0; padding: 4px 10px; }
+  app-financeiro .fin-tabela td { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  app-financeiro .fin-tabela td::before { content: attr(data-label); color: var(--slate); flex: none; }
+  app-financeiro .fin-tabela td .tag + .tag { margin-left: 0; }
+}
+
+/* requerimentos-do-processo.component.ts */
+app-requerimentos-do-processo { display: block; }
+app-requerimentos-do-processo .rdp { margin-bottom: 22px; }
+app-requerimentos-do-processo .rdp-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; margin-bottom: 10px; }
+app-requerimentos-do-processo .rdp-head h2 { display: flex; align-items: center; gap: 10px; }
+app-requerimentos-do-processo .rdp-head h2 .icon { color: var(--trail); width: 23px; height: 23px; }
+app-requerimentos-do-processo .rdp-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+app-requerimentos-do-processo .rdp-lista > li { padding: 10px 0; border-top: 1px solid var(--line); display: grid; gap: 4px; }
+app-requerimentos-do-processo .rdp-lista > li:first-child { border-top: 0; }
+app-requerimentos-do-processo .rdp-numero { font-weight: 650; font-size: 13px; }
+
+/* impressão da tramitação (impressao.css, com o seletor do contêiner do protótipo) */
+@media print {
+  body.imprimindo-tramitacao { background: #fff !important; }
+  body.imprimindo-tramitacao #app * { visibility: hidden; }
+  body.imprimindo-tramitacao app-tramitacao, body.imprimindo-tramitacao app-tramitacao * { visibility: visible; }
+  body.imprimindo-tramitacao app-tramitacao { position: absolute; left: 0; top: 0; width: 100%; margin: 0; }
+  body.imprimindo-tramitacao app-tramitacao .panel { box-shadow: none; border: 0; background: #fff; color: #000; }
+  body.imprimindo-tramitacao app-tramitacao .tram-acoes, body.imprimindo-tramitacao app-tramitacao .tram-filtro { display: none; }
+  body.imprimindo-tramitacao app-tramitacao .tag { border: 1px solid #000; background: #fff; color: #000; }
+  app-fluxograma-simplificado .caixa { break-inside: avoid; background: #fff !important; }
+  app-fluxograma-simplificado .dica { display: none !important; }
+}

@@ -1,0 +1,120 @@
+/*
+ * Peças que só o protótipo tem (entrada por perfil, selo, abas do Painel, filtro de período, Caixas dos analistas e a
+ * lista de processos do Interessado). Só tokens do tokens.css, no mesmo vocabulário visual do front.
+ */
+#app { min-height: 100vh; display: flex; flex-direction: column; }
+#app > .shell { flex: 1; }
+
+/* ---------- entrada sem senha: um cartão por perfil (visual da tela de login) */
+.entrada-perfis { width: min(1040px, 100%); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.perfil-card { background: var(--surface); border-radius: 14px; padding: 26px 24px 22px; box-shadow: 0 20px 60px rgba(0, 0, 0, .35); display: flex; flex-direction: column; gap: 10px; text-align: left; color: var(--ink); border: 0; font: inherit; cursor: pointer; }
+.perfil-card:hover { box-shadow: 0 0 0 3px var(--marker), 0 20px 60px rgba(0, 0, 0, .35); }
+.perfil-card .tile-icon { margin-bottom: 4px; }
+.perfil-card h2 { font-size: 1.375rem; }
+.perfil-card p { font-size: .9375rem; color: var(--slate); flex: 1; }
+.perfil-card .btn { align-self: flex-start; margin-top: 6px; pointer-events: none; }
+.entrada-nota { color: rgba(241, 244, 234, .78); font-size: .875rem; text-align: center; max-width: 60ch; }
+@media (max-width: 860px) { .entrada-perfis { grid-template-columns: 1fr; max-width: 440px; } }
+
+/* ---------- selo fixo no rodapé */
+.rodape-prototipo { display: flex; justify-content: center; padding: 0 16px 22px; }
+.selo-prototipo { display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border-radius: 999px; font-size: .75rem; font-weight: 600; color: var(--slate); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+.selo-prototipo .icon { width: 14px; height: 14px; }
+.login .selo-prototipo { background: transparent; color: rgba(241, 244, 234, .78); box-shadow: inset 0 0 0 1px rgba(241, 244, 234, .4); }
+
+/* ---------- botão "Trocar perfil" na barra (mesmo estilo do "Sair") */
+.who .trocar { background: transparent; color: inherit; font: inherit; cursor: pointer; padding: 4px 6px; margin-left: 2px; border-radius: 6px; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.who .trocar:hover { color: var(--on-ink); }
+@media (max-width: 520px) { .who .trocar { padding: 4px 2px; font-size: .8125rem; } }
+
+/* ---------- abas do Painel no cartão do título (onde a caixa vermelha indicava) */
+.dash-headline.com-abas { max-width: min(100%, 720px); }
+.abas-titulo { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 4px 22px; margin-top: 6px; }
+.abas-titulo a { font-family: var(--display); font-weight: 700; letter-spacing: -.02em; line-height: 1.1; font-size: 2.25rem; color: var(--slate); text-decoration: none; padding-bottom: 4px; border-bottom: 4px solid transparent; }
+.abas-titulo a:hover { color: var(--ink); }
+.abas-titulo a[aria-current=page] { color: var(--ink); border-bottom-color: var(--marker); }
+@media (max-width: 640px) { .abas-titulo a { font-size: 1.5rem; } }
+
+/* ---------- filtro de período do gráfico de protocolados × concluídos */
+.periodo { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 14px; padding: 12px 14px; border-radius: 12px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); }
+.periodo .campo-rotulado select { min-height: 38px; padding: 0 10px; font-size: .875rem; }
+.periodo .seg button { padding: 6px 14px; font-size: .875rem; }
+.periodo-resumo { font-size: .8125rem; color: var(--slate); }
+
+/* ---------- Caixas dos analistas */
+.ca-filtros { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 12px; align-items: end; margin-bottom: 14px; }
+.ca-filtros .search { position: relative; }
+.ca-filtros .search .icon { position: absolute; left: 12px; top: 12px; width: 16px; color: var(--slate); }
+.ca-filtros .search input { padding: 9px 12px 9px 37px; width: 100%; min-height: 42px; }
+.ca-filtros select { width: 100%; min-height: 42px; font-size: .875rem; }
+.ca-barra-acoes { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+.ca-contagem { font-size: .9375rem; }
+@media (max-width: 1000px) { .ca-filtros { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .ca-filtros { grid-template-columns: 1fr; } }
+
+.ca-tabela td, .ca-tabela th { white-space: nowrap; }
+.ca-tabela td.interessado-nome { white-space: normal; }
+.ca-tabela .num { text-align: right; font-variant-numeric: tabular-nums; }
+.ca-tabela th.num button { justify-content: flex-end; }
+.ca-tabela tr.clicavel { cursor: pointer; }
+.ca-tabela .dias-parado { font-weight: 700; font-variant-numeric: tabular-nums; }
+.ca-tabela .dias-parado.alto { color: var(--bad); }
+.ca-selos { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.ca-nome-link { background: transparent; padding: 0; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+.ca-nome-link:hover { color: var(--trail-deep); }
+.ca-num-link { font-weight: 700; color: var(--ink); }
+
+.empilhadas { display: grid; gap: 8px; min-width: 0; }
+.empilhada { display: grid; grid-template-columns: minmax(140px, 26%) 1fr auto; align-items: center; gap: 10px; min-width: 0; background: transparent; padding: 2px 4px; border-radius: 6px; text-align: left; color: var(--ink); font: inherit; }
+.empilhada:hover .rotulo { text-decoration: underline; }
+.empilhada .rotulo { display: flex; align-items: center; gap: 6px; font-size: .875rem; min-width: 0; overflow-wrap: anywhere; }
+.empilhada .rotulo .icon { width: 16px; height: 16px; color: var(--trail-deep); flex: none; }
+.empilhada .trilho { display: flex; height: 18px; border-radius: 4px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+.empilhada .parte { display: block; height: 100%; border-right: 2px solid var(--ink); min-width: 0; }
+.empilhada .valor { min-width: 3ch; text-align: right; font: 700 .9375rem var(--body); font-variant-numeric: tabular-nums; }
+.parte.cor-0 { background: var(--trail); } .parte.cor-1 { background: var(--marker); } .parte.cor-2 { background: var(--ok); }
+.parte.cor-3 { background: var(--l2); } .parte.cor-4 { background: var(--slate); } .parte.cor-5 { background: var(--l1); }
+.parte.cor-6 { background: var(--trail-deep); } .parte.cor-7 { background: var(--l3); }
+.parte.com-interessado { background: repeating-linear-gradient(45deg, var(--surface) 0 3px, var(--warn) 3px 6px); }
+.amostra-fatia.com-interessado { background: repeating-linear-gradient(45deg, var(--surface) 0 3px, var(--warn) 3px 6px); }
+@media (max-width: 560px) {
+  .empilhada { grid-template-columns: 1fr auto; grid-template-areas: "r v" "t t"; }
+  .empilhada .rotulo { grid-area: r; } .empilhada .valor { grid-area: v; } .empilhada .trilho { grid-area: t; }
+}
+
+.ca-cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; align-items: start; }
+.ca-cartao { border: 1px solid var(--line); border-radius: 13px; padding: 14px 16px; display: grid; gap: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, .05); min-width: 0; background: var(--surface); }
+.ca-cartao header { display: flex; align-items: center; gap: 10px; }
+.ca-cartao header .tile-icon { width: 36px; height: 36px; }
+.ca-cartao header .tile-icon .icon { width: 18px; height: 18px; }
+.ca-cartao h3 { font-size: 1rem; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.ca-cartao .ca-total { font: 700 1.25rem var(--body); font-variant-numeric: tabular-nums; }
+.ca-cartao .ca-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.ca-grupo + .ca-grupo { border-top: 1px solid var(--line); padding-top: 8px; }
+.ca-grupo-titulo { font-size: 12px; font-weight: 650; color: var(--slate); display: flex; justify-content: space-between; gap: 8px; }
+.ca-itens { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; }
+.ca-itens li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: baseline; font-size: 13px; }
+.ca-itens li .ca-num-link { font-size: 13px; }
+.ca-itens li .ca-int { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--slate); }
+.ca-itens li .ca-dias { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.ca-itens li .ca-dias.alto { color: var(--bad); }
+.ca-mais { justify-self: start; }
+
+.ca-esqueleto { display: grid; gap: 10px; padding: 8px 0; }
+
+/* ---------- Consulta do Interessado: os processos dele logo abaixo da busca */
+.meus-filtros { display: grid; grid-template-columns: 2fr repeat(3, minmax(0, 1fr)); gap: 10px; align-items: end; margin-bottom: 14px; }
+.meus-filtros select { width: 100%; min-height: 42px; font-size: .875rem; }
+@media (max-width: 900px) { .meus-filtros { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .meus-filtros { grid-template-columns: 1fr; } }
+
+
+
+.table-wrap.ca-tabela-wrap table { min-width: 720px; }
+
+/* ---------- nota de simulação (minha conta) */
+.mc-form input:disabled { background: var(--paper); color: var(--slate); }
+.ca-tabela th.ordenavel { padding: 10px 14px; }
+.ca-tabela th.ordenavel button { width: auto; padding: 0; display: inline-flex; }
+.ca-tabela th.num { text-align: right; }
+#consulta-corpo .table-wrap table { min-width: 720px; }

@@ -1,0 +1,15 @@
+/* Tela de login: cor única, marca e frase sobre o fundo, caixa central (R2, bloco 8) */
+body:has(.login) { background: #12302B; background-image: none; }
+.login { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(24px, 5vh, 44px); padding: 32px 20px 56px; background: #12302B; }
+.login .marca { display: flex; flex-direction: column; align-items: center; text-align: center; color: #F1F4EA; }
+.login .marca app-marca { flex-direction: column; gap: 14px; }
+.login .marca app-marca .escudo { width: clamp(96px, 16vh, 140px) !important; height: auto !important; aspect-ratio: 1; }
+.login .marca app-marca .wm { font-size: clamp(2.2rem, 6vw, 3.4rem); letter-spacing: .02em; color: #F1F4EA; line-height: 1; }
+.login .marca p { margin: 10px 0 0; font-size: 1.0625rem; color: rgba(241, 244, 234, .78); max-width: 34ch; }
+.login-card { width: min(440px, 100%); background: var(--surface); border-radius: 14px; padding: 32px; box-shadow: 0 20px 60px rgba(0, 0, 0, .35); }
+.login-card h2 { font-size: 1.375rem; margin-top: 6px; }
+.login-card .sub { font-size: .8125rem; margin-top: 6px; color: var(--slate); }
+.login-card form { margin-top: 16px; display: grid; gap: 12px; }
+.login-card .alert { margin-top: 0; }
+.login-card .note { margin: 18px 0 0; }
+@media (max-width: 520px) { .login { padding: 24px 20px 40px; } .login-card { padding: 24px 20px; } }
